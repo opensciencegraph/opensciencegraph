@@ -244,7 +244,7 @@ graph TD
 - Plain text and open tooling, fully transferable by design
 - Maintainer writes notes in Obsidian, Claude structures and harmonizes them following CONTRIBUTING.md
 - Maintainer reviews and curates in VS Code using Git
-- Site build with Quartz, hosted on Gitlab Pages, with Matomo analytics
+- Site build with Quartz, hosted on GitHub Pages, with Matomo analytics
 
 ```mermaid
 graph TD
@@ -254,17 +254,17 @@ graph TD
   claude -->|write nodes| nodes([Obsidian<br/>Structured node])
   nodes -->|harmonize| claude
   nodes -->|review| vsc([VS Code<br/>any maintainer curates])
-  vsc -->|commit| gl([GitLab])
-  gl -->|change log| vsc
-  gl -->|build| quartz([Quartz])
-  quartz -->|deploy| pages([GitLab Pages])
+  vsc -->|commit| gh([GitHub])
+  gh -->|change log| vsc
+  gh -->|build| quartz([Quartz])
+  quartz -->|deploy| pages([GitHub Pages])
   pages -->|measure| matomo([Matomo analytics])
 ```
 
 > [!note]
 > Openneuroscience Graph is build and maintained by me (Stephen Whitmarsh). I build a system that works for me, allows me to maintain and scale this work, while anticipating future contributions and maintenance by the community. The following is therefor written in the first-person, but I explain it because it might be useful for you - as future contributor - as well.
 >
-> I use Obsidian when I can, or write directly in TODO.md. I've installed Claude MCP, so that it can directly read and write within the vault. I then use it to scope and evaluate new notes against the inclusion criteria, write them up, and harmonize formatting, all following the rules, gates, and criteria set out in CONTRIBUTING.md. The end result is structured in the real vault format, including the YAML frontmatter. Through git integration in Visual Studio Code, it is easy for me to review, curate and validate new nodes. From each commit the site is automatically build with Quartz, hosted through GitLab Pages, and measured with Matomo (no cookies). For more details see CONTRIBUTING.md.
+> I use Obsidian when I can, or write directly in TODO.md. I've installed Claude MCP, so that it can directly read and write within the vault. I then use it to scope and evaluate new notes against the inclusion criteria, write them up, and harmonize formatting, all following the rules, gates, and criteria set out in CONTRIBUTING.md. The end result is structured in the real vault format, including the YAML frontmatter. Through git integration in Visual Studio Code, it is easy for me to review, curate and validate new nodes. From each commit the site is automatically build with Quartz, hosted through GitHub Pages, and measured with Matomo (no cookies). For more details see CONTRIBUTING.md.
 >
 > Because everything (vault and the build) is shared in Git, any maintainer, on any machine, can clone or pull the vault. 
 >
@@ -275,7 +275,7 @@ graph TD
 ## Where it lives
 
 - Site: **openneuroscience.org**
-- Repository: gitlab.com/icm-institute/dac/opensciencegraph
+- Repository: github.com/opensciencegraph/opensciencegraph
 - DOI: 10.5281/zenodo.20181900
 - [[FAIRsharing]]: https://fairsharing.org/8243
 - [[bio.tools]]: https://bio.tools/open_neuroscience_graph
@@ -283,7 +283,7 @@ graph TD
 - Contact: stephenwhitmarsh@proton.me
 
 > [!note]
-> The database and code are part of the open neuroscience ecosystem itself, and effort is keep it [[FAIR Principles|FAIR]]. This is important because standards, tools and actors all change continuously. Contributions, corrections, and suggestions are therefore essential, especially anything that makes this graph (and the field) more inclusive. Editing conventions, inclusion criteria, frontmatter fields, and Dataview query examples are in [CONTRIBUTING.md](https://gitlab.com/icm-institute/dac/opensciencegraph/-/blob/main/CONTRIBUTING.md) and [DATAVIEW.md](https://gitlab.com/icm-institute/dac/opensciencegraph/-/blob/main/content/DATAVIEW.md), or get in touch via the repository or by email.
+> The database and code are part of the open neuroscience ecosystem itself, and effort is keep it [[FAIR Principles|FAIR]]. This is important because standards, tools and actors all change continuously. Contributions, corrections, and suggestions are therefore essential, especially anything that makes this graph (and the field) more inclusive. Editing conventions, inclusion criteria, frontmatter fields, and Dataview query examples are in [CONTRIBUTING.md](https://github.com/opensciencegraph/opensciencegraph/blob/main/CONTRIBUTING.md) and [DATAVIEW.md](https://github.com/opensciencegraph/opensciencegraph/blob/main/content/DATAVIEW.md), or get in touch via the repository or by email.
 
 ## Citing
 

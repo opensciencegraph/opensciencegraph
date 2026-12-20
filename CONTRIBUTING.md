@@ -479,7 +479,7 @@ The graph is published as a citable, discoverable research output, and the facts
 
 **External registries.** The graph is registered in Zenodo, [bio.tools](https://bio.tools/open_neuroscience_graph) (`biotools:open_neuroscience_graph`), and FAIRsharing, and is discoverable through the w3id namespace above. These registrations are surfaced to readers in the `index.md` Citing section. Zenodo, bio.tools, and FAIRsharing are themselves nodes in the vault, so the graph's own registration uses the same `registeredIn` predicate the vault applies to any other registered entity.
 
-**Release cadence.** A GitLab release is cut quarterly with a version tag, and the archive is uploaded to Zenodo as a new version (a manual step of a few minutes). The Concept DOI continues to resolve to the latest version after each release. Outstanding registration tasks are tracked in `TODO.md` rather than here.
+**Release cadence.** A GitHub release is cut quarterly with a version tag, and the archive is uploaded to Zenodo as a new version (a manual step of a few minutes). The Concept DOI continues to resolve to the latest version after each release. Outstanding registration tasks are tracked in `TODO.md` rather than here.
 
 ---
 

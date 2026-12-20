@@ -8,7 +8,7 @@ authors:
     given-names: Stephen
     orcid: "https://orcid.org/0000-0002-3969-6565"
 url: "https://openneuroscience.org"
-repository-code: "https://gitlab.com/icm-institute/dac/opensciencegraph"
+repository-code: "https://github.com/opensciencegraph/opensciencegraph"
 license: CC-BY-4.0
 version: 1.1.0
 date-released: 2026-06-18

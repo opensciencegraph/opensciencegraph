@@ -40,9 +40,9 @@ export const sharedPageComponents: SharedLayout = {
   afterBody: [SchemaOrg()],
   footer: Component.CustomFooter({
     copyright: "Stephen Whitmarsh",
-    licenseUrl: "https://gitlab.com/icm-institute/dac/opensciencegraph/-/blob/main/LICENSE.md",
+    licenseUrl: "https://github.com/opensciencegraph/opensciencegraph/blob/main/LICENSE.md",
     links: {
-      Contribute: "https://gitlab.com/icm-institute/dac/opensciencegraph/-/blob/main/CONTRIBUTE.md",
+      Contribute: "https://github.com/opensciencegraph/opensciencegraph/blob/main/CONTRIBUTE.md",
       Privacy: "/Privacy",
     },
   }),

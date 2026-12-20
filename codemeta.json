@@ -4,7 +4,7 @@
   "name": "Open Neuroscience Graph",
   "description": "A map of the open science ecosystem for neuroscience.",
   "url": "https://openneuroscience.org",
-  "codeRepository": "https://gitlab.com/icm-institute/dac/opensciencegraph",
+  "codeRepository": "https://github.com/opensciencegraph/opensciencegraph",
   "license": "https://creativecommons.org/licenses/by/4.0/",
   "identifier": "https://doi.org/10.5281/zenodo.20181900",
   "sameAs": [

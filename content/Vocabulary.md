@@ -7,7 +7,7 @@ tags:
 
 # Vocabulary
 
-The graph uses three controlled vocabularies to structure every node and connection: entity types, research domains, and relationship predicates. This page documents each one. For contribution guidelines, editorial standards, and the inclusion criteria for new nodes, see [CONTRIBUTING.md](https://gitlab.com/icm-institute/dac/opensciencegraph/-/blob/main/CONTRIBUTING.md).
+The graph uses three controlled vocabularies to structure every node and connection: entity types, research domains, and relationship predicates. This page documents each one. For contribution guidelines, editorial standards, and the inclusion criteria for new nodes, see [CONTRIBUTING.md](https://github.com/opensciencegraph/opensciencegraph/blob/main/CONTRIBUTING.md).
 
 ## Entity types
 
