@@ -1,6 +1,12 @@
+---
+name: Node request
+about: Request that a new entity be added to the graph
+title: "Node request: "
+---
+
 ## Node request: <!-- entity name -->
 
-> Use this template to request that a new node be added to the graph. You do not need to create the node yourself — this issue is enough to start a conversation. If you want to contribute the node directly, open a merge request using the **New node** template instead.
+> Use this template to request that a new node be added to the graph. You do not need to create the node yourself — this issue is enough to start a conversation. If you want to contribute the node directly, open a pull request using the **New node** template instead.
 
 ---
 

@@ -1,6 +1,6 @@
 ## New node: <!-- entity name -->
 
-> Read [CONTRIBUTING.md](../../CONTRIBUTING.md) before submitting. This template covers the key gates. The full criteria, type definitions, and predicate vocabulary are there.
+> Read [CONTRIBUTING.md](https://github.com/opensciencegraph/opensciencegraph/blob/main/CONTRIBUTING.md) before submitting. This template covers the key gates. The full criteria, type definitions, and predicate vocabulary are there.
 
 ---
 

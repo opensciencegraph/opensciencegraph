@@ -1,6 +1,6 @@
 ## Node edit: <!-- node name(s) -->
 
-> Read [CONTRIBUTING.md](../../CONTRIBUTING.md) §Pre-Edit Gate before submitting.
+> Read [CONTRIBUTING.md](https://github.com/opensciencegraph/opensciencegraph/blob/main/CONTRIBUTING.md) §Pre-Edit Gate before submitting.
 
 ---
 

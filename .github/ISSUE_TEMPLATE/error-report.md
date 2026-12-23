@@ -1,3 +1,9 @@
+---
+name: Error report
+about: Report a factual error, stale claim, broken link or wrong connection
+title: "Error report: "
+---
+
 ## Error report: <!-- node name -->
 
 ### Type of error
