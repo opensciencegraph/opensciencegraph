@@ -1,6 +1,6 @@
 * text=auto eol=lf
 
-# Files excluded from git archive exports (GitLab release source archives, Zenodo deposits).
+# Files excluded from git archive exports (GitHub release source archives, Zenodo deposits).
 # Only operational/internal files are excluded; the full build system is retained
 # so that the archive is a complete, reproducible artifact.
 "FAIR registration.md" export-ignore
